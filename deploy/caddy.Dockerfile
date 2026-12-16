@@ -10,6 +10,6 @@
 # The upstream image CMD already runs:
 #   caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
 
-FROM caddy@sha256:4e2425f6009577e7c651010f16679c28f7d12df3e7b1914f941a7a3370746b3c
+FROM caddy@sha256:ba5419d52b77fc3e52d78418342ed27f009d9d36dbae790d12a5dfbbde1b4ab7
 
 COPY local/Caddyfile-railway /etc/caddy/Caddyfile
