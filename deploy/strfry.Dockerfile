@@ -7,7 +7,7 @@
 #
 # Data lives on the Railway volume mounted at /app/strfry-db.
 
-FROM dockurr/strfry@sha256:599ab3500dbfbe6cb78c668e1892cd9802c192d066df4660e8e3175034a8344d
+FROM dockurr/strfry@sha256:eb1704d15b1701fa5cd5cafd1496a561eab72349a13579ba9399911213a8415d
 
 # The pinned image includes Python 3. Verify the sole runtime dependency at
 # build time instead of fetching unpinned packages into the relay image.
